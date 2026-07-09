@@ -1,0 +1,67 @@
+
+h1 {
+    font-size: 50px;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #8b5a2b;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    margin: 30px 0;
+
+ }
+
+ p {
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+} 
+header{
+    background:#f8d6b3;
+    padding:20px 40px;
+    border-radius:12px;
+    margin:20px 0;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+    color:#333;
+} 
+img{
+    width:100%;
+    max-width:700px;
+    display:block;
+    margin:30px auto;
+    border-radius:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,.2);
+}
+p{
+    max-width:800px;
+    margin:auto;
+    font-size:20px;
+    line-height:1.7;
+    color:#444;
+    text-align:justify;
+}body{
+    background:#FFF8F0;
+}
+
+header{
+    background:#D97757;
+}
+
+header h1{
+    color:white;
+}
